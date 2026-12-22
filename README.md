@@ -6,9 +6,7 @@ Building scalable systems and shipping products that matter. Currently working o
 
 ## 💼 Experience
 
-- **Consultant / Software Engineer** @ Heartland Community Network (May 2025 - Present)
-- **Software Developer** @ Ascend Indiana (Jul 2024 - Dec 2024)
-- **Software Developer Intern** @ JPMorgan Chase & Co (Jun 2022 - Jul 2022)
+- **Software Developer intern** @ Ascend Indiana (Jul 2024 - Dec 2024)
 
 ## 🎓 Education
 
